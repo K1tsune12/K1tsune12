@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b1035,50:6d28d9,100:f97316&height=190&section=header&text=Hi,%20I'm%20Kitsune%20%F0%9F%A6%8A&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Steam%20%E2%80%A2%20Steam%20Deck%20%E2%80%A2%20Linux%20%26%20Windows&descAlignY=58&descSize=18&animation=fadeIn" alt="Hi, I'm Kitsune">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b1035,50:6d28d9,100:f97316&height=190&section=header&text=Hi,%20I'm%20Kitsune%20%F0%9F%A6%8A&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Steam%20%E2%80%A2%20Steam%20Deck%20%E2%80%A2%20Linux%20and%20Windows&descAlignY=58&descSize=18&animation=fadeIn" alt="Hi, I'm Kitsune">
 </p>
 
 <p align="center">
