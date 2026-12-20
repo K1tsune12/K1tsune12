@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b1035,50:6d28d9,100:f97316&height=190&section=header&text=Hi,%20I'm%20Kitsune%20%F0%9F%A6%8A&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Steam%20%E2%80%A2%20Steam%20Deck%20%E2%80%A2%20Windows%20tools&descAlignY=58&descSize=18&animation=fadeIn" alt="Hi, I'm Kitsune">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b1035,50:6d28d9,100:f97316&height=190&section=header&text=Hi,%20I'm%20Kitsune%20%F0%9F%A6%8A&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Steam%20%E2%80%A2%20Steam%20Deck%20%E2%80%A2%20Linux%20%26%20Windows&descAlignY=58&descSize=18&animation=fadeIn" alt="Hi, I'm Kitsune">
 </p>
 
 <p align="center">
   <a href="https://github.com/K1tsune12">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=F97316&center=true&vCenter=true&width=640&lines=I+make+Steam+look+and+feel+the+way+I+want;Decky+Loader+plugins+for+the+Steam+Deck;Millennium+plugins+and+themes+for+desktop+Steam;Small+Windows+tools+that+fix+everyday+annoyances" alt="Typing intro">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=F97316&center=true&vCenter=true&width=640&lines=I+make+Steam+look+and+feel+the+way+I+want;Decky+Loader+plugins+for+the+Steam+Deck;Millennium+plugins+and+themes+for+desktop+Steam;Linux+(SteamOS,+Bazzite)+and+Windows+tools" alt="Typing intro">
   </a>
 </p>
 
@@ -14,6 +14,7 @@
   <img src="https://img.shields.io/badge/Steam-171a21?style=for-the-badge&logo=steam&logoColor=white" alt="Steam">
   <img src="https://img.shields.io/badge/Decky_Loader-6d28d9?style=for-the-badge&logo=linux&logoColor=white" alt="Decky Loader">
   <img src="https://img.shields.io/badge/Millennium-f97316?style=for-the-badge&logo=lua&logoColor=white" alt="Millennium">
+  <img src="https://img.shields.io/badge/Linux-fcc624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
   <img src="https://img.shields.io/badge/Windows-0078d4?style=for-the-badge" alt="Windows">
 </p>
 
@@ -21,7 +22,7 @@
 
 I build the things I wish my games and launchers already had. Most of my work lives inside **Steam**: plugins that run in the Steam Deck's Game Mode through **Decky Loader**, and plugins and themes for desktop Steam through **Millennium**. Notifications that land where I want, achievement toasts with real flair, glassy themes, boot animations, artwork tools and Discord in Game Mode.
 
-Outside Steam I make small **Windows** apps that remove everyday friction, and I tinker with consoles (yes, even a jailbroken PS5).
+I work on both **Linux** (SteamOS and Bazzite, where all the Decky plugins run) and **Windows**, where I make small apps that remove everyday friction, and I tinker with consoles (yes, even a jailbroken PS5).
 
 ## 🛠️ What I code with
 
@@ -53,7 +54,7 @@ Outside Steam I make small **Windows** apps that remove everyday friction, and I
 | 🪟 [**Kitsune Mica**](https://github.com/K1tsune12/kitsune-mica) | Mica and acrylic glass for the Steam client |
 | 🎨 [**Steam Kitsune Theme**](https://github.com/K1tsune12/steam-kitsune-theme) | A personal take on the SpaceTheme skin |
 
-## 🪄 Windows & more
+## 🪄 Linux, Windows & more
 
 | Project | What it does |
 | :-- | :-- |
