@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/Steam-171a21?style=for-the-badge&logo=steam&logoColor=white" alt="Steam">
   <img src="https://img.shields.io/badge/Decky_Loader-6d28d9?style=for-the-badge&logo=linux&logoColor=white" alt="Decky Loader">
   <img src="https://img.shields.io/badge/Millennium-f97316?style=for-the-badge&logo=lua&logoColor=white" alt="Millennium">
-  <img src="https://img.shields.io/badge/Windows-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
+  <img src="https://img.shields.io/badge/Windows-0078d4?style=for-the-badge" alt="Windows">
 </p>
 
 ## 🦊 About me
