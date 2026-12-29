@@ -60,7 +60,8 @@ I work on both **Linux** (SteamOS and Bazzite, where all the Decky plugins run) 
 | :-- | :-- |
 | 👻 [**PhantomPlay**](https://github.com/K1tsune12/PhantomPlay) | Keep games running in the background without pausing, muting or losing the controller |
 | 📌 [**OnTopReplica Plus**](https://github.com/K1tsune12/OnTopReplicaPlus) | An always-on-top live clone of any window |
-| 🟪 [**Kitsune Pixel**](https://github.com/K1tsune12/kitsune-pixel) | A GIF studio and controller for iDotMatrix LED pixel displays |
+| 🟪 [**Kitsune Pixel**](https://github.com/K1tsune12/kitsune-pixel) | A GIF studio and controller for iDotMatrix LED pixel displays, on Windows, Linux and Android |
+| 🕹️ [**Disactivity Steam**](https://github.com/K1tsune12/disactivity-steam) | Simulate Discord game activity, including new games that Discord only detects through Steam |
 | 🎮 [**Vencord Steam Game Status**](https://github.com/K1tsune12/vencord-steam-game-status) | Shows what you're doing in a Steam game in your Discord activity |
 | 🌧️ [**GTA VI Dynamic Weather**](https://github.com/K1tsune12/gta6-dynamic-weather-ps5) | Real or custom weather for GTA VI on a jailbroken PS5 |
 
